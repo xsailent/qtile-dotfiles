@@ -18,6 +18,7 @@ Plug 'mattn/emmet-vim'
 Plug 'osyo-manga/vim-over'
 Plug 'gelguy/wilder.nvim'
 Plug 'tpope/vim-surround'
+" Plug 'fabi1cazenave/suckless.vim'
 " Finalize vim-plug
 call plug#end()
 

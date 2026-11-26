@@ -212,7 +212,17 @@ keys = [
     ),
     Key([mod], "s", lazy.spawn(boomer), desc="spawning boomer by tsoding"),
     Key([mod], "e", lazy.spawn(emoji), desc="rofi emoji"),
-    Key([mod], "o", lazy.spawn(xkill), desc="kill X11 apps")
+    Key([mod], "o", lazy.spawn(xkill), desc="kill X11 apps"),
+    Key([], "XF86AudioMute", lazy.spawn(f"{home}/.local/bin/vol-notify mute")),
+    Key([], "XF86AudioLowerVolume", lazy.spawn(f"{home}/.local/bin/vol-notify down")),
+    Key([], "XF86AudioRaiseVolume", lazy.spawn(f"{home}/.local/bin/vol-notify up")),
+
+    # Перезагрузка конфигурации (используется встроенная функция qtile)
+    Key([], "XF86Launch1", lazy.reload_config()),  # замените XF86Launch1 на имя, измеренное для 63
+
+    # Яркость
+    Key([], "XF86MonBrightnessDown", lazy.spawn("brightnessctl set 5%-")),
+    Key([], "XF86MonBrightnessUp", lazy.spawn("brightnessctl set +5%")),
 ]
 
 

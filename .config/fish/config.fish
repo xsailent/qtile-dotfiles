@@ -23,6 +23,9 @@ end
 alias ls='lsd'
 alias tree='lsd --tree'
 alias em='emacs'
+alias v='nvim'
+alias nv='nvim'
+alias vim='nvim'
 
 # быстрые команды для управления zapret
 alias zapret-config='$HOME/zapret-configs/install.sh'

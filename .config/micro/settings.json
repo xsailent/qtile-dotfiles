@@ -1,5 +1,5 @@
 {
-    "colorscheme": "darcula",
+    "colorscheme": "gruvbox",
     "lsp.ignoreMessages": "LS message1 to ignore|LS message 2 to ignore|...",
     "lsp.ignoreTriggerCharacters": "completion,signature",
     "lsp.server": "python=pyls,go=gopls,typescript=deno lsp,rust=rust-analyzer"

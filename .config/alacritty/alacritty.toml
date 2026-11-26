@@ -8,7 +8,6 @@
 
 [general]
 import = ["~/.config/alacritty/themes/themes/alacritty_0_12.toml", "fonts.toml"]
-
 live_config_reload = true
 
 [env]
@@ -31,7 +30,8 @@ save_to_clipboard = true
 decorations = "full"
 dynamic_title = true
 opacity = 1.0
-padding = { x = 5, y = 5 }
+#padding = { x = 5, y = 5 }
+padding = { x = 0, y = 0 }
 dynamic_padding = true
 resize_increments = true
 
